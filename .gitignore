@@ -12,3 +12,4 @@ dist/
 # Lokale bestanden
 *.zip
 .meezinger.json
+*.bundle
